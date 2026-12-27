@@ -1,0 +1,23 @@
+{
+  "name": "Cinematic Story Engine",
+  "version": "1.0.0",
+  "composition": "CinematicStory",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 30,
+    "durationInFrames": 900,
+    "aspectRatio": "9:16"
+  },
+  "audio": {
+    "narration": false,
+    "music": false,
+    "embeddedAudio": false
+  },
+  "visual": {
+    "style": "cinematic-2d-illustration",
+    "character": "reusable-male-vector-rig",
+    "caption": "svg-path-stroke-reveal"
+  }
+}

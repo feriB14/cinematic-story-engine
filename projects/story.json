@@ -1,0 +1,14 @@
+{
+  "id": "story-001",
+  "title": "Satu Tangan",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationInFrames": 900,
+  "caption": "bukan 1000 tepuk tangan yang saya harapkan, cukup 1 tangan yang menggapaiiku saat terjatuh",
+  "theme": {
+    "background": "#10131c",
+    "accent": "#e8b77b",
+    "text": "#f5eee4"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "cinematic-story-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cinematic 2D vertical story engine",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "validate": "node tools/validate-project.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "remotion bundle src/index.ts",
+    "render": "mkdir -p output && remotion render src/index.ts CinematicStory output/story.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "remotion": "4.0.551",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.7",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}
